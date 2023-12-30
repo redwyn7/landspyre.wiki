@@ -1,6 +1,6 @@
 ![banner2](https://github.com/redwyn7/landspyre/assets/154914383/d0e164ce-a22c-4b39-8d4a-2f3a0723f29a)
 
-*Version 1.0*
+*Version 1.0.4*
 
 ~ Redwyn
 
