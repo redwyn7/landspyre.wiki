@@ -120,6 +120,8 @@ A block's health is defined by the `Upkeep` category it falls under. `Earth: 125
 
 Every time a block is broken, it's health value is reduced by `1`.
 
+If TNT is used, health values will reduce by `50`.
+
 . . .
 
 ### Death Kick
@@ -128,7 +130,7 @@ If a player dies, they're kicked from the network to speed up queue time and ena
 ### Combat Logging
 When a player is damaged by any kind of entity, they are not allowed to log out or teleport for 15 seconds. If they log out, they are killed automatically. When the damaging entity dies, the combat log resets.
 
-### Boos Bar Compass
+### Boss Bar Compass
 The direction a player faces is displayed in a persistent boss bar at the top of screen for quick, easy comms.
 
 ### Wilderness Regeneration
