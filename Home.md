@@ -15,7 +15,7 @@ You may use /hub to return to queue at any time.
 > 2. Captains
 > 3. Members
 
-Your faction is displayed in blue.
+Your faction is displayed in yellow.
 
 To create a faction, any factionless player can use `/f create [name]`.
 
